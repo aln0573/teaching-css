@@ -1,0 +1,30 @@
+body {
+  background-color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: blue;
+  text-align: center;
+  padding: 20px;
+  text-transform: uppercase;
+}
+
+.para1 {
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.bold-text {
+  color: blue;
+  font-weight: 800;
+}
+
+.btn {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
